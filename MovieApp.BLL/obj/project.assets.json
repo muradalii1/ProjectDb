@@ -682,6 +682,19 @@
         "build": {
           "buildTransitive/net8.0/_._": {}
         }
+      },
+      "MovieApp.DAL/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.SqlServer": "10.0.0"
+        },
+        "compile": {
+          "bin/placeholder/MovieApp.DAL.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/MovieApp.DAL.dll": {}
+        }
       }
     }
   },
@@ -1666,11 +1679,17 @@
         "system.security.cryptography.protecteddata.nuspec",
         "useSharedDesignerContext.txt"
       ]
+    },
+    "MovieApp.DAL/1.0.0": {
+      "type": "project",
+      "path": "../MovieApp.DAL/MovieApp.DAL.csproj",
+      "msbuildProject": "../MovieApp.DAL/MovieApp.DAL.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
-      "Microsoft.EntityFrameworkCore.SqlServer >= 10.0.0"
+      "Microsoft.EntityFrameworkCore.SqlServer >= 10.0.0",
+      "MovieApp.DAL >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -1704,7 +1723,11 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\MovieApp.DAL.csproj": {
+              "projectPath": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\MovieApp.DAL.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

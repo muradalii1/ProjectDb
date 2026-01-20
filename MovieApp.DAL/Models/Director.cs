@@ -12,6 +12,10 @@ namespace MovieApp.DAL.Models
         public string? City { get; set; }
         public int Age { get; set; }
         public string Address { get; set; } = null!;
-
+        public List<Movie> Movies { get; set; }
+        public Director()
+        {
+            Movies = new List<Movie>();
+        }
     }
 }

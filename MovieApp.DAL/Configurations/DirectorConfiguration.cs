@@ -25,6 +25,39 @@ namespace MovieApp.DAL.Configurations
                 .HasMaxLength(500);
             builder.Property(d => d.Age)
                 .IsRequired();
+            builder.HasData
+                (
+                  new Director
+                  {
+                      Id = 1,
+                      Name = "Steven Spielberg",
+                      Description = "An American filmmaker known for his work in blockbuster films.",
+                      City = "Cincinnati",
+                      Age = 74,
+                      Address = "123 Hollywood Blvd, Los Angeles, CA"
+                  },
+                  new Director
+                  {
+                      Id = 2,
+                      Name = "Martin Scorsese",
+                      Description = "An American director known for his work in crime and drama films.",
+                      City = "New York",
+                      Age = 78,
+                      Address = "456 Movie St, New York, NY"
+                  },
+                    new Director
+                    {
+                        Id = 3,
+                        Name = "Christopher Nolan",
+                        Description = "A British-American filmmaker known for his complex storytelling and visual style.",
+                        City = "London",
+                        Age = 50,
+                        Address = "789 Cinema Ave, London, UK"
+                    }
+
+
+
+                );
 
         }
     }
