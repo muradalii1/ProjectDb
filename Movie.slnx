@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MovieApp.BLL/MovieApp.BLL.csproj" />
+  <Project Path="MovieApp.DAL/MovieApp.DAL.csproj" />
+  <Project Path="MovieApp.PL/MovieApp.PL.csproj" />
+</Solution>
