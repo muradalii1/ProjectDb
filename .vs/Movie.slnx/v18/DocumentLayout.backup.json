@@ -3,40 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\ayazl\\Desktop\\Movie\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Data\\Migrations\\20260120200120_mig_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MovieApp.DAL\\Data\\Migrations\\20260120200120_mig_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|c:\\users\\ayazl\\desktop\\movie\\movieapp.dal\\configurations\\movieconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|solutionrelative:movieapp.dal\\configurations\\movieconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{36DB2C3B-1A62-5325-AD8C-CABD3335E299}|MovieApp.BLL\\MovieApp.BLL.csproj|c:\\users\\ayazl\\desktop\\movie\\movieapp.bll\\services\\directorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36DB2C3B-1A62-5325-AD8C-CABD3335E299}|MovieApp.BLL\\MovieApp.BLL.csproj|solutionrelative:movieapp.bll\\services\\directorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|c:\\users\\ayazl\\desktop\\movie\\movieapp.dal\\models\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|solutionrelative:movieapp.dal\\models\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|c:\\users\\ayazl\\desktop\\movie\\movieapp.dal\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|solutionrelative:movieapp.dal\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Data\\Migrations\\20260120195301_mig_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MovieApp.DAL\\Data\\Migrations\\20260120195301_mig_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|c:\\users\\ayazl\\desktop\\movie\\movieapp.dal\\data\\movieappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|solutionrelative:movieapp.dal\\data\\movieappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|c:\\users\\ayazl\\desktop\\movie\\movieapp.dal\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|solutionrelative:movieapp.dal\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|c:\\users\\ayazl\\desktop\\movie\\movieapp.dal\\configurations\\movieconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|solutionrelative:movieapp.dal\\configurations\\movieconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|c:\\users\\ayazl\\desktop\\movie\\movieapp.dal\\configurations\\directorconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|solutionrelative:movieapp.dal\\configurations\\directorconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|c:\\users\\ayazl\\desktop\\movie\\movieapp.dal\\data\\movieappdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|solutionrelative:movieapp.dal\\data\\movieappdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{36DB2C3B-1A62-5325-AD8C-CABD3335E299}|MovieApp.BLL\\MovieApp.BLL.csproj|c:\\users\\ayazl\\desktop\\movie\\movieapp.bll\\services\\movieappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36DB2C3B-1A62-5325-AD8C-CABD3335E299}|MovieApp.BLL\\MovieApp.BLL.csproj|solutionrelative:movieapp.bll\\services\\movieappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|c:\\users\\ayazl\\desktop\\movie\\movieapp.dal\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|solutionrelative:movieapp.dal\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|c:\\users\\ayazl\\desktop\\movie\\movieapp.dal\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCABED0-809B-32BE-D701-2EAFEC8F9C41}|MovieApp.DAL\\MovieApp.DAL.csproj|solutionrelative:movieapp.dal\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,76 +42,89 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MovieAppDbcontext.cs",
+              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.BLL\\Services\\MovieAppDbcontext.cs",
+              "RelativeDocumentMoniker": "MovieApp.BLL\\Services\\MovieAppDbcontext.cs",
+              "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.BLL\\Services\\MovieAppDbcontext.cs",
+              "RelativeToolTip": "MovieApp.BLL\\Services\\MovieAppDbcontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T20:17:02.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "20260120200120_mig_3.cs",
-              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Data\\Migrations\\20260120200120_mig_3.cs",
-              "RelativeDocumentMoniker": "MovieApp.DAL\\Data\\Migrations\\20260120200120_mig_3.cs",
-              "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Data\\Migrations\\20260120200120_mig_3.cs",
-              "RelativeToolTip": "MovieApp.DAL\\Data\\Migrations\\20260120200120_mig_3.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "DirectorService.cs",
+              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.BLL\\Services\\DirectorService.cs",
+              "RelativeDocumentMoniker": "MovieApp.BLL\\Services\\DirectorService.cs",
+              "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.BLL\\Services\\DirectorService.cs",
+              "RelativeToolTip": "MovieApp.BLL\\Services\\DirectorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T20:01:20.494Z",
+              "WhenOpened": "2026-01-20T20:09:00.823Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Director.cs",
-              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Models\\Director.cs",
-              "RelativeDocumentMoniker": "MovieApp.DAL\\Models\\Director.cs",
-              "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Models\\Director.cs",
-              "RelativeToolTip": "MovieApp.DAL\\Models\\Director.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAgwBIAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T19:54:56.684Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "20260120195301_mig_2.cs",
-              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Data\\Migrations\\20260120195301_mig_2.cs",
-              "RelativeDocumentMoniker": "MovieApp.DAL\\Data\\Migrations\\20260120195301_mig_2.cs",
-              "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Data\\Migrations\\20260120195301_mig_2.cs",
-              "RelativeToolTip": "MovieApp.DAL\\Data\\Migrations\\20260120195301_mig_2.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T19:53:02.103Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "MovieConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Configurations\\MovieConfiguration.cs",
               "RelativeDocumentMoniker": "MovieApp.DAL\\Configurations\\MovieConfiguration.cs",
               "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Configurations\\MovieConfiguration.cs",
               "RelativeToolTip": "MovieApp.DAL\\Configurations\\MovieConfiguration.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAkwDgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-20T19:42:12.382Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Models\\BaseEntity.cs",
-              "RelativeDocumentMoniker": "MovieApp.DAL\\Models\\BaseEntity.cs",
-              "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Models\\BaseEntity.cs",
-              "RelativeToolTip": "MovieApp.DAL\\Models\\BaseEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "DirectorConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Configurations\\DirectorConfiguration.cs",
+              "RelativeDocumentMoniker": "MovieApp.DAL\\Configurations\\DirectorConfiguration.cs",
+              "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Configurations\\DirectorConfiguration.cs",
+              "RelativeToolTip": "MovieApp.DAL\\Configurations\\DirectorConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T19:39:34.228Z",
+              "WhenOpened": "2026-01-20T19:24:47.345Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
+              "Title": "MovieAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Data\\MovieAppDbContext.cs",
+              "RelativeDocumentMoniker": "MovieApp.DAL\\Data\\MovieAppDbContext.cs",
+              "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Data\\MovieAppDbContext.cs",
+              "RelativeToolTip": "MovieApp.DAL\\Data\\MovieAppDbContext.cs",
+              "ViewState": "AgIAAAYAAABgaC+hraoSwBEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:20:38.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Director.cs",
+              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Models\\Director.cs",
+              "RelativeDocumentMoniker": "MovieApp.DAL\\Models\\Director.cs",
+              "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Models\\Director.cs",
+              "RelativeToolTip": "MovieApp.DAL\\Models\\Director.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:54:56.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Movie.cs",
               "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Models\\Movie.cs",
               "RelativeDocumentMoniker": "MovieApp.DAL\\Models\\Movie.cs",
@@ -129,40 +138,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "DirectorConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Configurations\\DirectorConfiguration.cs",
-              "RelativeDocumentMoniker": "MovieApp.DAL\\Configurations\\DirectorConfiguration.cs",
-              "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Configurations\\DirectorConfiguration.cs",
-              "RelativeToolTip": "MovieApp.DAL\\Configurations\\DirectorConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "MovieApp.DAL\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "MovieApp.DAL\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T19:24:47.345Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MovieAppDbContextFactory.cs",
-              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Data\\MovieAppDbContextFactory.cs",
-              "RelativeDocumentMoniker": "MovieApp.DAL\\Data\\MovieAppDbContextFactory.cs",
-              "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Data\\MovieAppDbContextFactory.cs",
-              "RelativeToolTip": "MovieApp.DAL\\Data\\MovieAppDbContextFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T19:20:39.76Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MovieAppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Data\\MovieAppDbContext.cs",
-              "RelativeDocumentMoniker": "MovieApp.DAL\\Data\\MovieAppDbContext.cs",
-              "ToolTip": "C:\\Users\\ayazl\\Desktop\\Movie\\MovieApp.DAL\\Data\\MovieAppDbContext.cs",
-              "RelativeToolTip": "MovieApp.DAL\\Data\\MovieAppDbContext.cs",
-              "ViewState": "AgIAAAYAAABgaC+hraoSwBIAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T19:20:38.163Z",
+              "WhenOpened": "2026-01-20T19:39:34.228Z",
               "EditorCaption": ""
             }
           ]

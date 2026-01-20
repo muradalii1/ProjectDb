@@ -3,7 +3,10 @@ using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Text;
 
+
+
 namespace MovieApp.DAL.Models
+
 {
    public class Director: BaseEntity
     {
